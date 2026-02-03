@@ -1,0 +1,30 @@
+{
+  "name": "url-shortener",
+  "version": "1.0.0",
+  "description": "",
+  "homepage": "https://github.com/sahilsanas/URL-Shortener#readme",
+  "bugs": {
+    "url": "https://github.com/sahilsanas/URL-Shortener/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/sahilsanas/URL-Shortener.git"
+  },
+  "license": "ISC",
+  "author": "Sahil",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "start": "nodemon index.js"
+  },
+  "dependencies": {
+    "dotenv": "^17.2.3",
+    "express": "^5.2.1",
+    "mongoose": "^9.1.5",
+    "nanoid": "^3.3.11",
+    "nodemon": "^3.1.11"
+  },
+  "devDependencies": {
+    "prettier": "3.8.1"
+  }
+}
